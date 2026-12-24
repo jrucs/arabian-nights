@@ -509,7 +509,7 @@
   },
   {
     "id": "JIN-031",
-    "name": "Aladdin, Master of the Lamp",
+    "name": "Keeper of the Brass Lamp",
     "faction": "jinn",
     "symbol": "✹",
     "type": "Character",
@@ -521,9 +521,9 @@
       "Wish"
     ],
     "text": "Activated abilities of Relics you control cost 1 less to activate (minimum 1).\nTap: Untap target Relic you control.",
-    "flavor": "Once a tailor's idle son, now the one mortal whose whisper moves mountains.",
+    "flavor": "Once a humble apprentice of the bazaar, now the one mortal whose whisper moves mountains.",
     "art_source": "generate",
-    "art_brief": "Edmund Dulac 1913 watercolor and delicate ink outline: a poised young prince in emerald-and-gold brocade standing on a marble balcony, lifting an antique brass oil lamp as subtle golden light reflects on his face."
+    "art_brief": "Edmund Dulac 1913 watercolor and delicate ink outline: a robed nobleman in emerald-and-gold brocade standing on a marble balcony at twilight, holding an antique brass oil lamp glowing softly against starry domes."
   },
   {
     "id": "JIN-032",
