@@ -9,7 +9,7 @@ A 5-faction collectible/expandable card game drawn from *One Thousand and One Ni
 - **Constructed deckbuilding:** Build custom 50-card decks by combining factions and/or running multiples (up to **3 copies** of standard cards; **1 copy** of **Legendary** cards).
 - **Dual Win Condition:** Start at **10 Life** and **0 Renown**. Win by reducing your opponent to **0 Life** *or* reaching **10 Renown**.
 
-See [`docs/rules.md`](docs/rules.md) for the full game structure, turn sequence, keywords, and 50-card faction template.
+See [`docs/rules.md`](docs/rules.md) for the full game structure, turn sequence, keywords, and 50-card faction template, and [`docs/art-direction.md`](docs/art-direction.md) for the **Tarot Open *Unwan* + Slim *Muraqqa* Margin** visual spec.
 
 ---
 
